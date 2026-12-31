@@ -8,7 +8,7 @@ import json
 from pathlib import Path
 from typing import Mapping, Sequence
 
-from .scanner import ScannedFile
+from scanner import ScannedFile
 
 # Checked before single suffixes so multi-part archives stay intact.
 COMPOUND_EXTENSIONS: tuple[str, ...] = (

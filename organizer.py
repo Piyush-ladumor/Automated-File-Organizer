@@ -11,8 +11,8 @@ from pathlib import Path
 import shutil
 from typing import Collection, Mapping, Sequence
 
-from .classifier import ClassifiedFile, classify_files, get_effective_extension
-from .scanner import ScanResult, scan_directory
+from classifier import ClassifiedFile, classify_files, get_effective_extension
+from scanner import ScanResult, scan_directory
 
 DEFAULT_MANIFEST_NAME = ".organizer_manifest.json"
 CONFLICT_POLICIES: tuple[str, ...] = ("rename", "skip", "overwrite")
